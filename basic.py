@@ -1,0 +1,12 @@
+print("list")
+l1=[1,2."AB",3,"ryz",2,3]
+print(l1)
+print("Dictionary")
+D1={"a":134,"b":266:"c":343}
+print(d1)
+print("Tuple")
+t1=(10,20,30,40,50)
+print(t1)
+print("set")
+s1={10,20,30,40}
+print(s1)
